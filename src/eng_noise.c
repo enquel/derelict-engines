@@ -248,6 +248,11 @@ static const preset_t NOISE_PRESETS[] = {
      * a pitched chip-style buzz */
     {"ARCADE", {NZ_LFSR, 0, 127, 0, 127, 112, 0, 84}, {0, 80, 0, 50}, 0, 0, FX(0, 0, 10, 20), PAT(3)},
     {"METAL", {NZ_META, 0, 100, 40, 100, 32, 0, 0}, {0, 75, 40, 60}, 10, 0, FX(0, 20, 30, 45), PAT(7)},
+    /* DERELICT: dark ambient, appended (stores hold preset numbers: append only) */
+    {"DEEP WIND", {NZ_ANLG, 30, 40, 110, 64, 0, 110, 0}, {120, 100, 120, 120}, 0, 0, FX(0, 40, 30, 120), PAT(14)},
+    {"GEIGER", {NZ_DUST, 90, 100, 40, 0, 80, 90, 20}, {0, 90, 127, 80}, 0, 0, FX(0, 0, 40, 60), PAT(14)},
+    {"TRANSMIT", {NZ_LFSR, 0, 110, 20, 127, 112, 0, 72}, {20, 90, 110, 100}, 0, 0, FX(10, 0, 70, 90), PAT(16)},
+    {"REACTOR", {NZ_META, 20, 50, 100, 64, 90, 60, 30}, {100, 100, 127, 120}, 0, 0, FX(20, 30, 20, 110), PAT(15)},
 };
 
 static const engine_t ENG_NOISE = {

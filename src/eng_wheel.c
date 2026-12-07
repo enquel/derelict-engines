@@ -276,6 +276,8 @@ static const preset_t WHEEL_PRESETS[] = {
     {"GOSPEL", {6, 0, 0, 0, 1, 60, 40, 2}, {0, 64, 127, 45}, 0, 0, FX(0, 0, 0, 40), PAT(6)},
     {"SOFT FLUTE", {1, 0, -2, 0, 0, 10, 0, 1}, {0, 64, 127, 55}, 0, 0, FX(0, 20, 15, 55), PAT(5)},
     {"ROCK DRIVE", {7, 0, 0, 0, 0, 70, 100, 2}, {0, 64, 127, 40}, 0, 0, FX(35, 0, 10, 25), PAT(4)},
+    /* DERELICT: dark ambient, appended (stores hold preset numbers: append only) */
+    {"DEAD CHAPEL", {12, -4, 0, -6, 0, 0, 30, 0}, {80, 64, 127, 110}, 0, 0, FX(15, 20, 20, 110), PAT(14)},
 };
 
 static const engine_t ENG_WHEEL = {

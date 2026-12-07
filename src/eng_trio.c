@@ -350,6 +350,10 @@ static const preset_t TRIO_PRESETS[] = {
     {"SYNC LEAD", {9, 9, 0, 0, 0, 82, 30, 64}, {2, 70, 100, 40}, 18, 1, FX(0, 10, 40, 25), PAT(4)},
     {"RING BELL", {13, 0, 18, 6, 1, 96, 30, 64}, {0, 92, 0, 80}, 0, 0, FX(0, 20, 35, 55), PAT(7)},
     {"CHIP CHOIR", {1, 0, 12, 7, 1, 62, 95, 40}, {70, 90, 110, 85}, 30, 0, FX(0, 50, 20, 65), PAT(5)},
+    /* DERELICT: dark ambient, appended (stores hold preset numbers: append only) */
+    {"ORBITAL", {12, 7, -12, 12, 1, 70, 60, 64}, {90, 100, 110, 110}, 0, 0, FX(0, 40, 50, 110), PAT(16)},
+    {"BLACK BASS", {0, 0, -12, 14, 0, 30, 70, 64}, {10, 80, 100, 60}, 20, 1, FX(25, 0, 0, 30), PAT(15)},
+    {"NOTCH VOID", {8, 0, 0, 30, 3, 50, 100, 64}, {110, 100, 120, 120}, 0, 0, FX(0, 50, 30, 120), PAT(14)},
 };
 
 static const engine_t ENG_TRIO = {

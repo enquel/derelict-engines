@@ -271,6 +271,10 @@ static const preset_t PHASE_PRESETS[] = {
     {"RESO", {5, 0, 60, 60, 0, 0, 0, 0}, {0, 70, 30, 60}, 0, 0, FX(0, 0, 40, 40), PAT(1)},
     {"BELL", {6, 0, 80, 50, 0, 0, 0, 0}, {0, 95, 0, 90}, 0, 0, FX(0, 0, 30, 70), PAT(7)},
     {"WIRE", {4, 7, 70, 40, 7, 0, 0, 0}, {10, 80, 80, 60}, 0, 0, FX(15, 30, 30, 40), PAT(4)},
+    /* DERELICT: dark ambient, appended (stores hold preset numbers: append only) */
+    {"MONOLITH", {0, 5, 40, 20, 18, 0, 70, 30}, {100, 100, 127, 110}, 0, 0, FX(10, 30, 30, 100), PAT(14)},
+    {"SIGNAL", {6, 0, 90, 70, 0, 1, 0, 0}, {0, 100, 0, 110}, 0, 0, FX(0, 0, 70, 110), PAT(16)},
+    {"CONCRETE", {1, 7, 60, 30, 9, 1, 40, 80}, {60, 100, 110, 100}, 0, 0, FX(20, 20, 30, 90), PAT(14)},
 };
 
 static const engine_t ENG_PHASE = {
